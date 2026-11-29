@@ -1,5 +1,5 @@
 SPOOL TAPE DELAY
-A stereo tape delay plugin for Logic Pro and other DAWs that accept AU plugins.
+A stereo tape delay plugin for DAWs that accept AU plugins.
 NOTE:
 This plugin has only been tested on MacOS, functionality on other operating systems is not yet supported.
 
